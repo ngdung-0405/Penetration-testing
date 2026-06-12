@@ -65,9 +65,9 @@ This repository documents a course project on web application penetration testin
 
 ## Repository Contents
 
-- `portfolio_report_public.pdf`: public-friendly report version with personal/team assessment pages removed.
-- `CV_DESCRIPTION.md`: short project descriptions for CV, LinkedIn, or GitHub profile.
-- `PUBLICATION_NOTES.md`: checklist before publishing this project publicly.
+- `portfolio_report_public.pdf`
+- `CV_DESCRIPTION.md`
+- `PUBLICATION_NOTES.md`
 
 ## Disclaimer
 
